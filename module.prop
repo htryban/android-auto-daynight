@@ -1,0 +1,6 @@
+id=android-auto-daynight
+name=Android Auto Day/Night
+version=v1.0
+versionCode=1
+author=trydent
+description=Switches Android Auto between day and night at local sunrise and sunset instead of trusting the car's night signal, and stops the AA settings page popping up on connect.

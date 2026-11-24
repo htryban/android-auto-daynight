@@ -67,17 +67,17 @@ apply() {   # $1 = wanted value; returns 0 when done, 1 when it must retry later
 
 log "watcher start (ENABLED=$ENABLED FORCE='$FORCE')"
 refresh_location
-pending=""; last_next=""
+pending=""; last_state=""
 while :; do
   . "$MODDIR/config.sh"
   nap=$MAX_SLEEP
   if [ "$ENABLED" = 1 ] && [ -f "$PREF" ] && [ -s "$LOCF" ]; then
     set -- $(sun_state); state=$1; next=$4
-    if [ "$next" != "$last_next" ]; then
-      # new day/night period: refresh location once and recompute
-      [ -n "$last_next" ] && refresh_location && set -- $(sun_state) && state=$1 && next=$4
+    if [ "$state" != "$last_state" ]; then
+      # day/night flipped (or first run): refresh location once and recompute
+      [ -n "$last_state" ] && refresh_location && set -- $(sun_state) && state=$1 && next=$4
       log "now $state; sunrise $(date -d @$2 +%H:%M) sunset $(date -d @$3 +%H:%M); next change $(date -d @$next '+%m-%d %H:%M')"
-      last_next=$next
+      last_state=$state
     fi
     want=${FORCE:-$state}
     apply "$want" || nap=$PENDING_RETRY

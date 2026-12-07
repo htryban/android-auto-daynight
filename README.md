@@ -65,4 +65,15 @@ On uninstall the module hands day/night back to the car (`car_day_night_mode=car
 
 ## License
 
-MIT
+Copyright (C) 2026 Henry Tryban
+
+Android Auto Day/Night is free software: you can redistribute it and/or modify it under the terms
+of the [GNU General Public License, version 3](LICENSE). Anyone who shares this module or a
+version of it must share its full source under the same license. Versions before this license
+change (commit `b420528` and earlier) were released under the MIT License.
+
+### Name
+
+The license covers the code, not the Android Auto Day/Night name or its module ID. Use them only
+to refer to this module or in unmodified builds of it. If you publish a modified version, give it
+a different name and module ID so it isn't mistaken for this one.

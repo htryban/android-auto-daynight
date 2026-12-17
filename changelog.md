@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.2
+
+### What's new
+- **Update checks.** Your root manager can now tell you when a new version is out, and show its changelog.
+- **License.** Now GPLv3.
+
+No changes to how the module works.
+
+### Upgrading
+Install this zip from your root manager and reboot. Your `config.sh` is kept.
+
 ## v1.1
 
 ### What's new

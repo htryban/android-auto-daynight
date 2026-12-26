@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Android Auto Day/Night icon">
+
 # Android Auto Day/Night
 
 A small Magisk / KernelSU / KernelSU-Next module that switches Android Auto between its day (light) and night (dark) look at local sunrise and sunset, instead of trusting the car's night signal. It also stops the Android Auto settings page from popping up on your phone every time the car connects.
@@ -72,8 +74,8 @@ of the [GNU General Public License, version 3](LICENSE). Anyone who shares this 
 version of it must share its full source under the same license. Versions before this license
 change (commit `b420528` and earlier) were released under the MIT License.
 
-### Name
+### Name and icon
 
-The license covers the code, not the Android Auto Day/Night name or its module ID. Use them only
-to refer to this module or in unmodified builds of it. If you publish a modified version, give it
-a different name and module ID so it isn't mistaken for this one.
+The license covers the code, not the Android Auto Day/Night name, its icon or its module ID. Use
+them only to refer to this module or in unmodified builds of it. If you publish a modified
+version, give it a different name, icon and module ID so it isn't mistaken for this one.

@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.3
+
+### What's new
+- **New icon.** Shown on the module's action shortcut and in the README.
+
+No changes to how the module works.
+
+### Upgrading
+Install this zip from your root manager and reboot. Your `config.sh` is kept.
+
 ## v1.2
 
 ### What's new
